@@ -1,4 +1,5 @@
 # AttendTrack (`attendance-tracker`)
+* **Відео** https://drive.google.com/file/d/1VDqfGb0qTz5Tc7by8CxFf0TQbvteAMkl/view?usp=sharing
 
 ## Опис проєкту
 **AttendTrack** (код проєкту — `AT`) — система обліку відвідуваності студентів із використанням хмарних сервісів Google Workspace, GitHub та Google Colab. Проєкт демонструє повний робочий процес підготовки документації, структурованого зберігання даних, розмежування прав доступу та автоматизованого аналізу відвідуваності.
